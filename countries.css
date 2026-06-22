@@ -1,0 +1,158 @@
+.body
+{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: rgba(0, 0, 0, 0);
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 36px; 
+}
+nav a {
+    text-decoration: none;    /* quita el subrayado */
+    color: #444;
+    font-size: 20px;
+    font-weight: 500;
+    font-style: Quicksand;
+}
+.btn-header{
+    padding: 10px 20px;
+    background-color: #2f7432;
+    color: white;
+    border: none;   
+    border-radius: 10px;    
+    font-size: 20px;
+    font-weight: 500;
+    object-fit: cover;
+    text-decoration: none; 
+    font-style: Quicksand; 
+    
+}
+
+.nac-header {
+    text-align: center;
+    padding: 70px 6% 0;
+}
+ 
+.nac-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.6rem, 6vw, 4.2rem);
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+ 
+.nac-header p {
+    font-size: 1rem;
+    color: var(--gris);
+    margin-top: 10px;
+}
+.nac-pais {
+    background: rgb(250, 247, 243);        /* fondo blanco que destaca del fondo crema */
+    border: 1px solid #cac6be; /* borde sutil */
+    border-radius: 14px;       /* esquinas redondeadas */
+    padding: 28px 24px;        /* espacio interno para que respire */
+}
+
+/* ---- COLLAGE DE FOTOS ----
+   Truco: un contenedor "relative" + fotos "absolute"
+   Cada foto se rota con transform: rotate()
+*/
+.nac-collage {
+    position: relative;
+    max-width: 560px;
+    height: 420px;
+    margin: 60px auto 70px;
+}
+ 
+.nac-foto {
+    position: absolute;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 14px 34px rgba(0,0,0,0.14);
+    background: #ddd;   /* color mientras carga la imagen */
+}
+ 
+/* Cada foto tiene su propia posición y rotación */
+.nac-foto-1 {
+    top: 30px; left: 0;
+    width: 170px; height: 240px;
+    transform: rotate(-9deg);
+    z-index: 1;
+}
+.nac-foto-2 {
+    top: 10px; right: 10px;
+    width: 190px; height: 220px;
+    transform: rotate(8deg);
+    z-index: 1;
+}
+.nac-foto-3 {
+    bottom: 30px; left: 40px;
+    width: 165px; height: 150px;
+    transform: rotate(-6deg);
+    z-index: 2;
+}
+.nac-foto-4 {
+    bottom: 0; right: 30px;
+    width: 175px; height: 180px;
+    transform: rotate(7deg);
+    z-index: 2;
+}
+.nac-foto-5 {
+    bottom: -10px; left: 150px;
+    width: 150px; height: 130px;
+    transform: rotate(4deg);
+    z-index: 1;
+}
+ 
+/* La foto central: más grande, con borde blanco, sin rotar */
+.nac-foto-centro {
+    top: 70px; left: 50%;
+    transform: translateX(-50%);
+    width: 230px; height: 230px;
+    border: 7px solid white;
+    border-radius: 22px;
+    z-index: 5;
+}
+.nac-lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 70px;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 6%;
+}
+ 
+.nac-pais-nombre {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+ 
+.nac-pais-desc {
+    font-size: 0.85rem;
+    color: #333;
+    line-height: 1.65;
+}
+ 
+/* Hace que un elemento del grid ocupe TODO el ancho */
+.nac-pais-full {
+    grid-column: 1 / -1;   /* desde la primera columna hasta la última */
+    justify-self: center;
+    text-align: center;
+    max-width: 280px;
+}
+footer p { 
+    font-size: 0.78rem; 
+    color: #777;
+    text-align: left;
+    }
